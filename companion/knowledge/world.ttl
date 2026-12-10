@@ -1,0 +1,23 @@
+@prefix lc: <https://example.org/living-companion#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+lc:World a owl:Ontology .
+lc:Character a owl:Class .
+lc:Friend a owl:Class ; rdfs:subClassOf lc:Character .
+lc:Place a owl:Class .
+lc:FictionalEvent a owl:Class ; owl:disjointWith lc:NewsArticle .
+lc:NewsArticle a owl:Class .
+lc:friendOf a owl:SymmetricProperty .
+lc:livesIn a owl:ObjectProperty .
+lc:fact a owl:DatatypeProperty .
+
+lc:mira a lc:Character ; rdfs:label "Мира" ; lc:livesIn lc:helsinki ;
+    lc:friendOf lc:lev, lc:elina ;
+    lc:fact "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки." .
+lc:helsinki a lc:Place ; rdfs:label "Хельсинки Финляндия город" ;
+    lc:fact "Город персонажа — Хельсинки, страна — Финляндия. Новости поступают отдельно из Yle." .
+lc:lev a lc:Friend ; rdfs:label "Лев Льва Львом друг музыка выставка" ;
+    lc:friendOf lc:mira ; lc:fact "Лев — звукорежиссёр и давний друг Миры. Готовит звуковое сопровождение её выставки." .
+lc:elina a lc:Friend ; rdfs:label "Элина Элиной подруга керамика чашка" ;
+    lc:friendOf lc:mira ; lc:fact "Элина — керамист и подруга Миры. Они делят мастерскую и пьют чай по четвергам." .
