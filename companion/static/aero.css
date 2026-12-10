@@ -1,0 +1,173 @@
+/* Reference-led glossy Aero treatment. Layout and data states live in style.css. */
+:root {
+  font-size:18px;
+  --orange-glass:radial-gradient(ellipse at 32% 1%,#fff9 0%,#fff0 33%),radial-gradient(ellipse at 80% 115%,#fff5 0%,#fff0 48%),linear-gradient(180deg,#ffc169 0%,#ff920f 22%,#ed6b00 53%,#ff9800 82%,#ffb446 100%);
+  --orange-hover:radial-gradient(ellipse at 32% 1%,#fffd 0%,#fff0 40%),radial-gradient(ellipse at 80% 115%,#fffb 0%,#fff0 48%),linear-gradient(180deg,#ffcf8a 0%,#ffa329 22%,#f67b00 53%,#ffa20a 82%,#ffc568 100%);
+  --orange-edge:#ffc180;
+  --glass-edge:rgba(255,255,255,.25);
+}
+.app-shell { grid-template-columns:244px minmax(390px,1fr) 350px; gap:14px }
+.sidebar { padding:25px 18px 22px }
+.brand-lumo { display:flex; align-items:center; gap:13px; width:auto; max-width:none; margin:1px 5px 30px; border:0; border-radius:0; padding:0; overflow:visible; background:transparent; box-shadow:none }
+.brand-icon { display:block; width:58px; height:58px; border-radius:18px; overflow:hidden; flex-shrink:0; filter:drop-shadow(0 3px 4px #0002) }
+.brand-icon img { display:block; width:113%; height:113%; max-width:none; transform:translate(-5.75%,-5.75%); filter:none }
+.brand-name { font-family:"Arial Rounded MT Bold","Segoe UI",system-ui,sans-serif; font-size:2rem; font-weight:850; letter-spacing:-1px; line-height:1 }
+.new-chat { margin-bottom:22px; min-height:50px; border-radius:26px; font-size:.875rem; gap:10px; padding:11px 15px }
+.new-chat svg,.sidebar-link svg,.icon-button svg,.mood-icon { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0 }
+.sidebar-link { font-size:.8125rem; gap:8px; padding:12px 0 }
+.sidebar-link svg { width:23px; height:23px }
+.local-label { font-size:.75rem; margin-bottom:13px }
+.chat-item { font-size:.875rem; padding:15px 11px; border-radius:16px }
+.chat-symbol { font-size:1.2rem }
+.chat-header { min-height:94px; padding:18px 22px; gap:12px }
+.header-avatar { width:50px; height:50px; border-radius:17px }
+.chat-header h1 { font-size:1.2rem; gap:9px }
+.chat-header p { font-size:.72rem }
+.ai-tag { font-size:.65rem; padding:3px 6px }
+.icon-button { min-width:44px; min-height:44px; border-radius:50%; font-size:1.6rem; font-weight:650 }
+.theme-toggle svg { width:24px; height:24px; stroke-width:2.2 }
+.mood-pill { min-height:44px; padding:9px 13px; font-size:.75rem; gap:7px; border-radius:25px }
+.mood-icon { width:23px; height:23px }
+.message-body { font-size:1rem; line-height:1.8 }
+.message-label { font-size:.8rem; gap:10px }
+.message-label img { width:32px; height:32px; border-radius:11px }
+.message-label time { font-size:.72rem }
+.message-actions { gap:5px; margin-top:15px }
+.feedback,.trace-button { font-size:.8rem; padding:7px 9px; border:2px solid var(--line); color:var(--muted); border-radius:20px; min-height:38px }
+.feedback:not(:disabled),.trace-button { border-color:var(--line); background:linear-gradient(180deg,#fff1,transparent 55%,#fff1); box-shadow:inset 0 1px 0 #fff1 }
+.message.user { border-radius:25px 25px 8px 25px; padding:17px 20px; box-shadow:inset 0 2px 0 #fff2,inset 0 -2px 6px #0001,0 6px 16px #0001 }
+.conversation-intro { margin:35px auto 28px }
+.conversation-intro h2 { font-size:2.4rem; margin:0; line-height:1.15 }
+.panel-heading { font-size:1rem; min-height:87px; padding:26px 23px 20px; font-weight:600 }
+.tab-list { border-radius:25px; padding:5px }
+.tab-list button { border-radius:20px; min-height:42px; font-size:.8rem; padding:9px 5px }
+.portrait-block { padding:22px 14px; border-radius:25px; background:radial-gradient(ellipse at 0 0,#fff2,transparent 70%),var(--glass); box-shadow:inset 0 2px 0 #fff2,inset 0 -2px 8px #0001 }
+.portrait-block img { width:126px; height:126px }
+.portrait-block h2 { font-size:1.7rem; margin:0 0 6px }
+.portrait-block p { font-size:.85rem }
+.friends-row { gap:10px }
+.friends-row .friend { padding:11px 8px; gap:8px; border-radius:18px }
+.friends-row .friend-avatar { width:42px; height:42px; border-radius:14px }
+.friend strong { font-size:.85rem }
+.friends-row .friend p { font-size:.68rem; white-space:normal; line-height:1.45 }
+.mini-heading h3 { font-size:.95rem }
+.mini-heading span,.story-card .date,.news-source,.memory-card .memory-key { font-size:.7rem; letter-spacing:.4px }
+.panel-intro,.mood-description,.story-card p,.news-card p,.bio-copy { font-size:.875rem; line-height:1.75 }
+.small-note,.event-reason,.meter-label,.news-date,.log-item p { font-size:.75rem; line-height:1.65 }
+.story-card h3,.news-card h3 { font-size:1rem }
+.outline-button,.news-actions button,.news-actions a,.story-card .discuss,details summary { font-size:.82rem }
+.outline-button { min-height:44px; border-radius:23px }
+.memory-card button { font-size:.75rem; padding:5px 0 }
+.memory-card blockquote { font-size:.75rem }
+.log-item h4,.setting-row p { font-size:.82rem }
+.suggestions button { font-size:.8rem; min-height:42px; border-radius:23px }
+/* Bright curved reflections stay at the edges, away from text. */
+.composer { position:relative; border-radius:38px; padding:8px 8px 8px 22px; min-height:74px; background:linear-gradient(180deg,#3b3b40 0%,#27272c 32%,#17171b 70%,#2b2b30 100%); border:2px solid #6f6f77; box-shadow:inset 0 2px 2px #ffffff72,inset 0 -3px 5px #0007,0 8px 20px #0002 }
+.composer:focus-within { border-color:#ffb35b; box-shadow:inset 0 2px 2px #ffffff72,inset 0 -3px 5px #0007,0 0 0 4px #ff8b1318,0 8px 20px #0002 }
+.composer textarea { font-size:1rem; padding:14px 0; line-height:1.5 }
+.composer button { position:relative; width:56px; height:56px; border-radius:50%; background:var(--orange-glass); border:2px solid var(--orange-edge); color:#fff; box-shadow:inset 0 2px 2px #fff,inset 0 -3px 3px #a6430055,0 2px 0 #9e4900,0 6px 13px #ff7b002f; overflow:hidden; isolation:isolate; transition:transform .35s var(--ease),box-shadow .45s,filter .35s }
+.composer button::before { content:""; position:absolute; width:65%; height:24%; top:5%; left:11%; border-radius:50%; transform:rotate(-18deg); background:linear-gradient(180deg,#fff9,#fff0); z-index:-1; transition:transform .7s var(--ease),opacity .5s }
+.composer button::after { content:""; position:absolute; width:85%; height:42%; bottom:5%; right:3%; border-radius:50%; border-bottom:2px solid #fff9; transform:rotate(-18deg); pointer-events:none; z-index:-1 }
+.composer button svg { width:29px; height:29px; fill:currentColor; stroke:none; filter:drop-shadow(0 1px 1px #9a3e0055); transition:transform .35s var(--ease),opacity .3s }
+.composer button:hover:not(:disabled) { background:var(--orange-hover); transform:translateY(-2px); box-shadow:inset 0 2px 2px #fff,inset 0 -3px 3px #a6430033,0 3px 0 #9e4900,0 9px 22px #ff7b0055 }
+.composer button:hover:not(:disabled)::before { transform:translateX(5px) rotate(-23deg) }
+.composer button:active:not(:disabled) { transform:translateY(2px) scale(.96); filter:saturate(1.12); box-shadow:inset 0 3px 8px #9f3c0044,inset 0 1px 1px #fff7,0 1px 0 #9e4900 }
+.composer button:disabled { opacity:.7 }
+.send-spinner { display:none; position:absolute; inset:15px; border:4px solid #fff5; border-top-color:#fff; border-right-color:#fff; border-radius:50% }
+.composer button.is-loading { opacity:.9 }
+.composer button.is-loading svg { opacity:0 }
+.composer button.is-loading .send-spinner { display:block; animation:send-spin .9s linear infinite }
+.new-chat,[data-theme="light"] .new-chat,.tab-list button[aria-selected="true"],[data-theme="light"] .tab-list button[aria-selected="true"],.feedback.selected,[data-theme="light"] .feedback.selected { background:var(--orange-glass); color:#532000; border:2px solid #ffbc70; box-shadow:inset 0 2px 1px #fff9,inset 0 -2px 2px #a6430040,0 3px 8px #f97c1522; font-weight:650; opacity:1 }
+.new-chat:hover:not(:disabled),[data-theme="light"] .new-chat:hover:not(:disabled) { background:var(--orange-hover); transform:translateY(-2px); box-shadow:inset 0 2px 2px #fff,inset 0 -2px 2px #a6430040,0 5px 15px #f97c1544 }
+.new-chat:active:not(:disabled),.tab-list button:active { transform:translateY(1px) scale(.98); box-shadow:inset 0 2px 5px #7f300030 }
+.theme-toggle,.outline-button { background:linear-gradient(170deg,#ffffff22,#ffffff05 48%,#ffffff0d 52%,#ffffff17); box-shadow:inset 0 1px 1px #ffffff88,inset 0 -2px 3px #0002,0 3px 7px #0001 }
+[data-theme="light"] .composer { background:linear-gradient(180deg,#fff 0%,#f3f3f6 35%,#e7e7ec 65%,#fdfdff 100%); border-color:#b8b8c2; box-shadow:inset 0 3px 2px #fff,inset 0 -3px 4px #b1b1bd33,0 6px 18px #3b3b4d12 }
+[data-theme="light"] .composer:focus-within { border-color:#c9803b; box-shadow:inset 0 3px 2px #fff,inset 0 -3px 4px #b1b1bd33,0 0 0 4px #ff8b1317 }
+[data-theme="light"] .theme-toggle,[data-theme="light"] .outline-button,[data-theme="light"] .suggestions button { background:linear-gradient(170deg,#fff 0%,#f9f9fc 40%,#e5e5ec 52%,#fff 100%); box-shadow:inset 0 2px 1px #fff,inset 0 -2px 3px #a1a1af22,0 3px 8px #0001; border-color:#b7b7c3; color:#36363e }
+[data-theme="light"] .message.assistant { border-radius:25px; box-shadow:inset 0 2px 0 #fff,0 6px 15px #37374a09 }
+.composer-note { font-size:.7rem; line-height:1.5 }
+.status-meter { margin-top:18px }
+.status-meter .meter-label { margin:0 0 9px; font-size:.8rem }
+.status-meter + .outline-button { margin-top:24px }
+meter { height:12px; border:1px solid var(--line); border-radius:20px; background:linear-gradient(180deg,#0002,#fff1); box-shadow:inset 0 1px 3px #0002 }
+meter::-webkit-meter-bar { height:10px; border:0; border-radius:20px; background:transparent }
+meter::-webkit-meter-optimum-value { background:var(--orange-glass); box-shadow:inset 0 1px 1px #fff9,inset 0 -1px 1px #a6430055; border-radius:20px }
+meter::-moz-meter-bar { background:var(--orange-glass); box-shadow:inset 0 1px 1px #fff9; border-radius:20px }
+[data-theme="light"] meter { background:linear-gradient(180deg,#d9d9e1,#f9f9fc); border-color:#c5c5ce; box-shadow:inset 0 1px 3px #34344418 }
+@keyframes send-spin { to { transform:rotate(360deg) } }
+@media(min-width:1600px) { .app-shell { grid-template-columns:258px minmax(390px,1fr) 374px } }
+@media(max-width:1250px) { .app-shell { grid-template-columns:222px minmax(345px,1fr) 310px; gap:10px; padding:10px }.sidebar { padding:23px 14px }.brand-lumo { gap:10px }.brand-name { font-size:1.85rem }.brand-icon { width:51px; height:51px }.new-chat { font-size:.8rem; padding:11px 12px }.chat-header { gap:9px; padding:16px }.chat-header h1 { font-size:1.05rem }.header-avatar { width:44px; height:44px }.chat-header p { font-size:.66rem }.mood-pill #mood-label { display:none }.mood-pill { padding:8px; min-width:44px; justify-content:center }.friends-row { grid-template-columns:1fr }.friends-row .friend p { font-size:.75rem }.friends-row .friend-avatar { width:42px; height:42px }.friends-row .friend { padding:10px 12px }.sidebar-link { font-size:.75rem } }
+@media(max-width:1050px) { .app-shell { grid-template-columns:222px minmax(0,1fr) }.details-panel { width:360px }.friends-row { grid-template-columns:1fr 1fr }.friends-row .friend { padding:10px 7px }.friends-row .friend p { font-size:.68rem }.mood-pill #mood-label { display:block } }
+@media(max-width:650px) {
+  .app-shell { padding:0; gap:0 }.sidebar { width:294px; padding:26px 20px }.chat-main { border:0 }.brand-lumo { margin-bottom:30px }.brand-name { font-size:2rem }.brand-icon { width:58px; height:58px }
+  .chat-header { padding:12px 9px; gap:8px; min-height:86px }.header-avatar { width:42px; height:42px; border-radius:14px }.chat-header h1 { font-size:1.1rem }.chat-header p { font-size:.68rem }.chat-header .ai-tag { display:none }
+  .chat-header .mood-pill { display:none }.chat-header .icon-button { width:38px; min-width:38px; min-height:42px }.chat-header .theme-toggle { margin-left:auto }.chat-header .icon-button svg { width:25px; height:25px }.separator,#city-time { display:none }
+  .messages-scroll { padding:0 17px 12px }.message-body { font-size:1rem; line-height:1.75 }.message-label { font-size:.8rem }.message-label time { font-size:.72rem }.message-label img { width:30px; height:30px }
+  .message.user { padding:15px 17px; max-width:95% }.message-actions { gap:6px }.feedback,.trace-button { font-size:.8rem; padding:7px 9px }
+  .composer-area { padding:10px 10px max(14px,env(safe-area-inset-bottom)) }.composer { padding:7px 7px 7px 19px; border-radius:34px; min-height:68px }.composer textarea { font-size:1rem; padding:12px 0 }.composer button { width:50px; height:50px }.composer button svg { width:27px; height:27px }.send-spinner { inset:12px }
+  .composer-note { font-size:.65rem; gap:8px }#char-count { display:none }.suggestions button { font-size:.75rem; min-height:43px }.conversation-intro h2 { font-size:2rem; margin:0 }
+  .details-panel { max-width:94vw; width:360px }.panel-heading { font-size:1rem; min-height:80px }.tab-list button { font-size:.85rem }.detail-content { padding:20px }
+  .new-chat { font-size:.9rem }.sidebar-link { font-size:.85rem }.local-label { font-size:.78rem }.chat-item { font-size:.9rem }
+}
+/* A lit glass ring is the shared marker for the active chat and model. */
+.neon-ring { display:inline-block; flex:0 0 auto; width:24px; height:24px; border:3px solid transparent; border-radius:50%; background:linear-gradient(var(--panel-solid),var(--panel-solid)) padding-box,conic-gradient(from 25deg,#fff1c7,#ffb536 18%,#ff7b00 40%,#ffb541 72%,#fff5d5) border-box; box-shadow:0 0 5px #ff9a17aa,0 0 14px #ff7b0055,inset 0 0 6px #ff8a0055 }
+.chat-symbol.neon-ring { opacity:1; width:24px; height:24px }
+.chat-item { gap:12px; overflow:visible }
+.chat-item .chat-title { min-width:0 }
+.chat-item:not(.active) .neon-ring { border-color:var(--edge); background:var(--glass); box-shadow:inset 0 1px 1px #fff2 }
+[data-theme="light"] .chat-item:not(.active) .neon-ring { border-color:#c3c3cc; background:linear-gradient(145deg,#fff,#e5e5ed); box-shadow:inset 0 1px 1px #fff }
+.local-label { gap:12px; min-height:32px }
+.model-ring { width:26px; height:26px }
+.local-label[data-state="offline"] .model-ring { opacity:.5; box-shadow:none; filter:grayscale(1) }
+.local-label[data-state="loading"] .model-ring { animation:ring-breathe 1.8s ease-in-out infinite }
+.local-label[data-state="demo"] .model-ring { box-shadow:0 0 6px #ff8a0055,inset 0 0 4px #ff8a0033 }
+@keyframes ring-breathe { 50% { opacity:.5; box-shadow:0 0 3px #ff9a1766,0 0 8px #ff7b0033,inset 0 0 4px #ff8a0033 } }
+
+/* The glass edges only appear when content continues beyond that edge. */
+.scroll-glass { position:relative; flex:1; min-height:0; min-width:0; overflow:hidden; --scroll-glass-tint:rgba(27,27,30,.6) }
+[data-theme="light"] .scroll-glass { --scroll-glass-tint:rgba(246,246,249,.65) }
+.scroll-glass > [data-glass-scroll] { height:100%; min-height:0; overflow-y:auto; overscroll-behavior:contain; scroll-padding-block:30px }
+.scroll-glass::before,.scroll-glass::after { content:""; position:absolute; z-index:3; left:0; right:0; height:30px; pointer-events:none; opacity:0; background:var(--scroll-glass-tint); backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px); transition:opacity .3s var(--ease) }
+.scroll-glass::before { top:0; mask-image:linear-gradient(#000,transparent); -webkit-mask-image:linear-gradient(#000,transparent) }
+.scroll-glass::after { bottom:0; mask-image:linear-gradient(transparent,#000); -webkit-mask-image:linear-gradient(transparent,#000) }
+.scroll-glass.can-scroll-up::before,.scroll-glass.can-scroll-down::after { opacity:1 }
+.chat-list-frame { min-height:60px; margin:0 -4px }
+.chat-list-frame::before,.chat-list-frame::after { height:20px }
+#chat-list { padding:8px 4px; scrollbar-color:var(--line) transparent }
+.panel-heading { padding:17px 22px; min-height:87px; flex-shrink:0 }
+#close-details { display:grid }
+@media(min-width:1051px) {
+  .app-shell.details-collapsed { grid-template-columns:244px minmax(0,1fr) }
+  .details-collapsed .details-panel { display:none }
+  .details-collapsed #details-button { display:grid }
+}
+@media(min-width:1051px) and (max-width:1250px) { .app-shell.details-collapsed { grid-template-columns:222px minmax(0,1fr) } }
+@media(min-width:1600px) { .app-shell.details-collapsed { grid-template-columns:258px minmax(0,1fr) } }
+
+/* Friends open from their portraits; the same canonical data fills the card. */
+.friends-row { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.friends-row .friend-card { position:relative; flex-direction:column; align-items:flex-start; text-align:left; padding:14px 12px; gap:9px; border:2px solid var(--line); box-shadow:inset 0 1px 1px #fff2; min-width:0 }
+.friend-card:hover { border-color:var(--accent-line); background:var(--glass),var(--accent-soft); transform:translateY(-2px); box-shadow:inset 0 1px 1px #fff3,0 6px 16px #ff800017 }
+.friends-row .friend-card .friend-avatar { width:50px; height:50px; border-radius:17px }
+.friend-caption { display:block; font-size:.68rem; color:var(--muted); line-height:1.5; margin-top:3px; overflow-wrap:anywhere }
+.friend-arrow { position:absolute; top:19px; right:10px; width:18px; height:18px; fill:none; stroke:var(--muted); stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round }
+#friend-dialog { width:min(550px,94vw); height:min(780px,88dvh); max-height:88dvh; padding:0; overflow:hidden; background:var(--glass),var(--panel-solid) }
+#friend-dialog[open] { display:flex; flex-direction:column }
+#friend-dialog .dialog-header { padding:18px 24px; border-bottom:1px solid var(--line); flex-shrink:0 }
+#friend-name { margin:0; font-size:1.5rem }
+#friend-content { padding:24px; scrollbar-width:thin; scrollbar-color:var(--line) transparent }
+.friend-profile-hero { display:flex; align-items:center; gap:24px }
+.friend-profile-hero img { width:132px; height:132px; border-radius:32px; border:2px solid var(--edge); box-shadow:0 8px 24px #0002; object-fit:cover }
+.friend-profile-hero p { color:var(--muted); font-size:.95rem; line-height:1.65; margin:0 }
+.friend-bio { font-size:1rem; line-height:1.75; margin:24px 0 }
+.friend-stories-title { font-size:1rem; font-weight:600; margin:26px 0 12px }
+#friend-content > .outline-button { margin:8px 0 6px }
+@media(max-width:650px) {
+  .scroll-glass::before,.scroll-glass::after { height:25px }
+  #friend-dialog { max-height:90dvh; height:min(780px,90dvh) }
+  #friend-dialog .dialog-header { padding:14px 20px }
+  #friend-content { padding:20px }
+  .friend-profile-hero { flex-direction:column; align-items:flex-start; gap:16px }
+  .friend-profile-hero img { width:112px; height:112px }
+}
+@media(prefers-reduced-motion:reduce) { .send-spinner { animation:none!important; border-style:dotted } }

@@ -1,0 +1,265 @@
+{
+  "synthetic_data": true,
+  "cases": [
+    {
+      "user": "Меня зовут Саша. Я живу в Казани. Я люблю фотографию. Сегодня мне немного грустно — тяжёлый день.",
+      "answer": "Саша, приятно познакомиться. Я понимаю, что бывают такие дни, когда всё кажется немного тяжелым. Иногда просто нужно немного замедлиться. Мне кажется, когда настроение такое, бывает полезно найти что-то, что немного отвлечёт, даже если это просто посмотреть на что-то, что меня вдохновляет, например, на город. Ты любишь фотографию, да? Мне всегда интересно, какие моменты ты на снимках ищешь.",
+      "seconds": 40.82,
+      "meta": {
+        "provider": "llama",
+        "model": "SILLY-Gemma-4-E2B",
+        "usage": {
+          "completion_tokens": 567,
+          "prompt_tokens": 1460,
+          "total_tokens": 2027,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "input_tokens_preflight": 1460,
+        "repairs": 0,
+        "finish_reason": "stop",
+        "in_reply_to": 37,
+        "sources": [],
+        "trace": {
+          "memory_ids": [
+            13,
+            14,
+            15
+          ],
+          "retrieved_memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "story_ids": [
+            "exhibition-0"
+          ],
+          "graph_facts": [
+            "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+          ],
+          "method": "FTS5 + явные RDF-связи + последние события",
+          "style": {
+            "detail": 0.5,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "mood": {
+            "valence": 0.21,
+            "energy": 0.64,
+            "label": "В своём ритме",
+            "description": "Спокойная, любопытная и открытая разговору."
+          }
+        },
+        "topics": [
+          "фотография",
+          "город"
+        ],
+        "fiction": true
+      }
+    },
+    {
+      "user": "Помнишь, как меня зовут и что я люблю? И как идут дела у Льва с вашей выставкой?",
+      "answer": "Ты любишь фотографию. Ты живёшь в Казани. Тебя зовут Саша. Это то, что ты рассказал; если что-то изменилось, поправь меня.\n\nА у нас вот что: Лев прислал первую дорожку для выставки. В середине запись испортил ветер. Мы решили не делать вид, что так и задумано: завтра он попробует записать этот фрагмент заново.",
+      "seconds": 0.05,
+      "meta": {
+        "provider": "memory",
+        "model": "Проверенные факты из памяти",
+        "repairs": 0,
+        "finish_reason": "stop",
+        "usage": {},
+        "in_reply_to": 40,
+        "sources": [],
+        "trace": {
+          "memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "retrieved_memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "story_ids": [
+            "exhibition-1",
+            "exhibition-0"
+          ],
+          "graph_facts": [
+            "Лев — звукорежиссёр и давний друг Миры. Готовит звуковое сопровождение её выставки.",
+            "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+          ],
+          "method": "FTS5 + явные RDF-связи + последние события",
+          "style": {
+            "detail": 0.5,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "mood": {
+            "valence": 0.04,
+            "energy": 0.563,
+            "label": "Задумчивая",
+            "description": "Что-то задело. Меньше шуток, больше внимания."
+          }
+        },
+        "topics": [
+          "фотография"
+        ],
+        "fiction": true
+      }
+    },
+    {
+      "user": "Расскажи немного про Элину.",
+      "answer": "Элина — это моя подруга и соседка по мастерской. Она керамист. Мы с ней делим мастерскую и по четвергам пьём чай.",
+      "seconds": 26.52,
+      "meta": {
+        "provider": "llama",
+        "model": "SILLY-Gemma-4-E2B",
+        "usage": {
+          "completion_tokens": 369,
+          "prompt_tokens": 1636,
+          "total_tokens": 2005,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "input_tokens_preflight": 1636,
+        "repairs": 0,
+        "finish_reason": "stop",
+        "in_reply_to": 42,
+        "sources": [],
+        "trace": {
+          "memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "retrieved_memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "story_ids": [
+            "exhibition-1",
+            "exhibition-0"
+          ],
+          "graph_facts": [
+            "Элина — керамист и подруга Миры. Они делят мастерскую и пьют чай по четвергам.",
+            "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+          ],
+          "method": "FTS5 + явные RDF-связи + последние события",
+          "style": {
+            "detail": 0.35,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "mood": {
+            "valence": 0.04,
+            "energy": 0.563,
+            "label": "Задумчивая",
+            "description": "Что-то задело. Меньше шуток, больше внимания."
+          }
+        },
+        "topics": [],
+        "fiction": true
+      }
+    },
+    {
+      "user": "Давай обсудим эту новость. Что из неё известно, а что пока нельзя утверждать?",
+      "answer": "Я могу рассказать о новости, которая у нас сейчас есть. Это про возможности для зимних занятий в Хельсинки. Из того, что известно, город предлагает хорошие условия для тех, кто хочет заниматься физической активностью в холодное время года. Пока я не могу сказать ничего более конкретного о том, как это может быть полезно именно тебе.",
+      "seconds": 12.42,
+      "meta": {
+        "provider": "llama",
+        "model": "SILLY-Gemma-4-E2B",
+        "usage": {
+          "completion_tokens": 134,
+          "prompt_tokens": 2016,
+          "total_tokens": 2150,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "input_tokens_preflight": 2016,
+        "repairs": 0,
+        "finish_reason": "stop",
+        "in_reply_to": 44,
+        "sources": [
+          {
+            "id": "504027ca31590347",
+            "title": "Winter exercise opportunities abound",
+            "summary": "Helsinki offers something for everyone when it comes to physical activity in the colder months, with terrific facilities for sledgers, swimmers, skiers and cyclists alike. Find great tips for keeping active through the winter season!",
+            "url": "https://www.hel.fi/en/news/winter-exercise-opportunities-abound",
+            "source": "Город Хельсинки · официальный сайт",
+            "published": "2026-12-10T09:36:45+00:00",
+            "sample": false
+          }
+        ],
+        "trace": {
+          "memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "retrieved_memory_ids": [
+            15,
+            14,
+            13
+          ],
+          "story_ids": [
+            "exhibition-1",
+            "exhibition-0"
+          ],
+          "graph_facts": [
+            "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+          ],
+          "method": "FTS5 + явные RDF-связи + последние события",
+          "style": {
+            "detail": 0.35,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "mood": {
+            "valence": 0.04,
+            "energy": 0.563,
+            "label": "Задумчивая",
+            "description": "Что-то задело. Меньше шуток, больше внимания."
+          }
+        },
+        "topics": [
+          "город"
+        ],
+        "fiction": false
+      }
+    }
+  ],
+  "model": {
+    "ready": true,
+    "mode": "llama",
+    "label": "SILLY-Gemma-4-E2B",
+    "owned": true,
+    "loading": false,
+    "configured": true
+  },
+  "news_status": "live",
+  "final_state": {
+    "style": {
+      "detail": 0.35,
+      "initiative": 0.45,
+      "warmth": 0.65
+    },
+    "topics": {
+      "книги": 0.5,
+      "фотография": 0.55,
+      "музыка": 0.5,
+      "город": 0.5
+    },
+    "mood": {
+      "valence": 0.04,
+      "energy": 0.563
+    },
+    "day": 1,
+    "last_date": "2026-12-10",
+    "turns": 4,
+    "story_index": 1
+  }
+}

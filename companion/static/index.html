@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0c0c0e"><meta name="description" content="Lumo — локальный AI-чат с характером, памятью и своей историей. Мира — вымышленная собеседница из Хельсинки."><title>Lumo · разговор с Мирой</title><link rel="icon" type="image/png" href="/static/lumo-icon.png"><link rel="apple-touch-icon" href="/static/lumo-icon.png"><script src="/static/theme.js"></script><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/aero.css"><script src="/static/app.js" defer></script></head>
+<body>
+<a class="skip-link" href="#composer">К сообщению</a>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Разговоры">
+    <a class="brand brand-lumo" href="/" aria-label="Lumo, главная"><span class="brand-icon"><img src="/static/lumo-icon.png" alt="" width="60" height="60"></span><span class="brand-name">Lumo</span></a>
+    <button class="new-chat" id="new-chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Новый разговор</button>
+    <div class="scroll-glass chat-list-frame"><nav id="chat-list" aria-label="История чатов" data-glass-scroll></nav></div>
+    <div class="sidebar-bottom">
+      <div class="local-label" id="model-status" data-state="offline"><span class="neon-ring model-ring" aria-hidden="true"></span><span id="model-summary">Подключаемся…</span></div>
+      <button class="sidebar-link" id="model-settings">Настройки общения <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><path d="M3 8h4M10 15h4M17 10h4"/></svg></button>
+      <a class="sidebar-link" href="/api/export" download>Сохранить мои данные <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></a>
+    </div>
+  </aside>
+  <main class="chat-main">
+    <header class="chat-header">
+      <button class="icon-button mobile-only" id="menu-button" aria-label="Открыть список разговоров" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <img class="header-avatar" src="/static/mira.png" alt="AI-иллюстрация Миры" width="48" height="48">
+      <div><h1>Мира <span class="ai-tag">AI-персонаж</span></h1><p>Хельсинки, Финляндия <span class="separator">/</span> <span id="city-time">--:--</span></p></div>
+      <button class="mood-pill" id="mood-button" aria-controls="details-panel" aria-expanded="true"><svg class="mood-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span id="mood-label">В своём ритме</span></button>
+      <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Включить светлую тему" title="Включить светлую тему"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.2A8.6 8.6 0 0 1 10.8 3.5a8.8 8.8 0 1 0 9.7 9.7Z"/></svg></button>
+      <button class="icon-button mobile-only" id="details-button" aria-label="Открыть дневник и память" aria-controls="details-panel" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M15 4v16M7 9h4M7 13h4"/></svg></button>
+    </header>
+    <div class="scroll-glass messages-frame"><div class="messages-scroll" id="messages-scroll" data-glass-scroll>
+      <div class="conversation-intro" id="intro"><h2>Хорошо, что ты здесь.</h2></div>
+      <div id="messages" class="messages" role="log" aria-label="Переписка" aria-live="polite"></div>
+      <div class="suggestions" id="suggestions"><button data-prompt="Привет, Мира! Как проходит твой день?">Как твой день?</button><button data-prompt="Расскажи о Льве и вашей выставке">Что за история с выставкой?</button><button data-prompt="Мне сегодня немного грустно">Хочется выговориться</button></div>
+    </div>
+    </div><div class="composer-area">
+      <div class="selected-news" id="selected-news" hidden></div>
+      <div class="connection-error" id="connection-error" role="alert" hidden></div>
+      <form id="composer" class="composer"><label class="sr-only" for="message-input">Сообщение Мире</label><textarea id="message-input" rows="1" maxlength="2000" placeholder="Сообщение…" required></textarea><button type="submit" id="send-button" aria-label="Отправить сообщение" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 2.8 3.2 9.5c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.4-6.6c.5-.3.9-.1.5.3L10 13.7l-.3 4.7c.5 0 .7-.2 1-.5l2.2-2.1 4.6 3.4c.8.5 1.4.3 1.6-.8l3-14.2c.3-1.3-.5-1.9-1.4-1.4Z"/></svg><span class="send-spinner" aria-hidden="true"></span></button></form>
+      <div class="composer-note"><span id="reply-status">Мира — вымышленный персонаж. Новости — из реальных источников.</span><span id="char-count">0 / 2000</span></div>
+    </div>
+  </main>
+  <aside class="details-panel" id="details-panel" aria-label="Мир Миры">
+    <div class="panel-heading"><span>О Мире</span><button class="icon-button" id="close-details" aria-label="Закрыть панель о Мире"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="tab-list" role="tablist" aria-label="О персонаже"><button role="tab" id="tab-life" aria-controls="detail-content" aria-selected="true" data-tab="life">Её день</button><button role="tab" id="tab-memory" aria-controls="detail-content" aria-selected="false" data-tab="memory">Память</button><button role="tab" id="tab-news" aria-controls="detail-content" aria-selected="false" data-tab="news">Город</button></div>
+    <div class="scroll-glass detail-frame"><div id="detail-content" class="detail-content" role="tabpanel" aria-labelledby="tab-life" data-glass-scroll></div></div>
+  </aside>
+</div>
+<div class="drawer-overlay" id="drawer-overlay" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="trace-dialog"><div class="dialog-header"><h2>Что повлияло на ответ</h2><button class="icon-button" id="close-trace" aria-label="Закрыть">×</button></div><div id="trace-content"></div></dialog>
+<dialog id="friend-dialog" aria-labelledby="friend-name"><div class="dialog-header"><h2 id="friend-name"></h2><button class="icon-button" id="close-friend" aria-label="Закрыть карточку друга"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="scroll-glass friend-frame"><div id="friend-content" data-glass-scroll></div></div></dialog>
+<noscript>Для чата нужен JavaScript. API и инструкция запуска находятся в README проекта.</noscript>
+</body></html>

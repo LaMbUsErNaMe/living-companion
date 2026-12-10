@@ -18,7 +18,7 @@ class Settings:
     llama_server: str = field(default_factory=lambda: os.getenv("COMPANION_LLAMA_SERVER", ""))
     gpu_layers: int = field(default_factory=lambda: int(os.getenv("COMPANION_GPU_LAYERS", "0")))
     model_timeout: float = field(default_factory=lambda: float(os.getenv("COMPANION_MODEL_TIMEOUT", "180")))
-    news_url: str = field(default_factory=lambda: os.getenv("COMPANION_NEWS_URL", "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"))
+    news_url: str = field(default_factory=lambda: os.getenv("COMPANION_NEWS_URL", "https://www.hel.fi/en/news/rss"))
 
     def __post_init__(self):
         if self.mode not in {"demo", "llama"}:

@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-10",
+  "scenario": "Browser review with fictional Sasha, Kazan and photography. Separate localhost profile; not personal user data.",
+  "day_numbering": "state.day is zero-based; 1 means visible day 2. Advanced explicitly with the UI demo button, not by waiting 24 hours.",
+  "identity_redaction": "Profile, chat and request identifiers omitted. Numeric message, memory and event IDs retained for evidence links.",
+  "mode": "llama",
+  "state_after_reset_and_reload": {
+    "style": {
+      "detail": 0.5,
+      "initiative": 0.45,
+      "warmth": 0.65
+    },
+    "topics": {
+      "книги": 0.5,
+      "фотография": 0.5,
+      "музыка": 0.5,
+      "город": 0.5
+    },
+    "mood": {
+      "valence": 0.04,
+      "energy": 0.563
+    },
+    "day": 1,
+    "last_date": "2026-12-10",
+    "turns": 4,
+    "story_index": 1
+  },
+  "mood_after_reset": {
+    "valence": 0.04,
+    "energy": 0.563,
+    "label": "Задумчивая",
+    "description": "Что-то задело. Меньше шуток, больше внимания."
+  },
+  "chats": [
+    {
+      "conversation": 1,
+      "title": "Меня зовут Саша. Я живу в Казани. Я люблю фо",
+      "messages": [
+        {
+          "id": 54,
+          "role": "assistant",
+          "content": "Привет, я Мира. Чиню старые книги, снимаю город на плёнку и иногда слишком долго выбираю чашку для кофе.\n\nМы с Львом придумали маленькую выставку: мои фотографии города и его записи уличных звуков. Пока только выбрали шесть снимков. Элина предложила помочь с оформлением.\n\nКак проходит твой день?",
+          "created": "2026-12-10T17:13:31.631128+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "provider": "greeting",
+            "fiction": true,
+            "story_ids": [
+              0
+            ]
+          }
+        },
+        {
+          "id": 55,
+          "role": "user",
+          "content": "Меня зовут Саша. Я живу в Казани. Я люблю фотографию. Мне грустно после тяжёлого дня.",
+          "created": "2026-12-10T17:14:04.773260+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "news_ids": [],
+            "news_snapshot": [],
+            "generation_started": "2026-12-10T17:14:04.801508+00:00"
+          }
+        },
+        {
+          "id": 56,
+          "role": "assistant",
+          "content": "Саша, приятно познакомиться. Казань, наверное, очень красивый город, у вас там много интересного, думаю. Я понимаю, что иногда после тяжёлого дня бывает грустно. Надеюсь, у тебя найдётся время, чтобы немного отдохнуть и восстановить силы.",
+          "created": "2026-12-10T17:14:12.314141+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "provider": "llama",
+            "model": "SILLY-Gemma-4-E2B",
+            "usage": {
+              "completion_tokens": 90,
+              "prompt_tokens": 1458,
+              "total_tokens": 1548,
+              "prompt_tokens_details": {
+                "cached_tokens": 976
+              }
+            },
+            "input_tokens_preflight": 1458,
+            "repairs": 0,
+            "finish_reason": "stop",
+            "in_reply_to": 55,
+            "sources": [],
+            "trace": {
+              "memory_ids": [
+                16
+              ],
+              "retrieved_memory_ids": [
+                18,
+                17,
+                16
+              ],
+              "story_ids": [
+                "exhibition-0"
+              ],
+              "graph_facts": [
+                "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+              ],
+              "method": "FTS5 + явные RDF-связи + последние события",
+              "style": {
+                "detail": 0.5,
+                "initiative": 0.45,
+                "warmth": 0.65
+              },
+              "mood": {
+                "valence": 0.21,
+                "energy": 0.64,
+                "label": "В своём ритме",
+                "description": "Спокойная, любопытная и открытая разговору."
+              }
+            },
+            "topics": [
+              "фотография",
+              "город"
+            ],
+            "fiction": true
+          },
+          "elapsed_seconds": 7.51
+        }
+      ]
+    },
+    {
+      "conversation": 2,
+      "title": "Помнишь, как меня зовут и что я люблю? И как",
+      "messages": [
+        {
+          "id": 57,
+          "role": "assistant",
+          "content": "Рада продолжить наш разговор.\n\nЛев прислал первую дорожку для выставки. В середине запись испортил ветер. Мы решили не делать вид, что так и задумано: завтра он попробует записать этот фрагмент заново.\n\nКак проходит твой день?",
+          "created": "2026-12-10T17:16:05.790086+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "provider": "greeting",
+            "fiction": true,
+            "story_ids": [
+              1
+            ]
+          }
+        },
+        {
+          "id": 58,
+          "role": "user",
+          "content": "Помнишь, как меня зовут и что я люблю? И как идут дела у Льва с вашей выставкой?",
+          "created": "2026-12-10T17:16:06.153548+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "news_ids": [],
+            "news_snapshot": [],
+            "generation_started": "2026-12-10T17:16:06.171075+00:00"
+          }
+        },
+        {
+          "id": 59,
+          "role": "assistant",
+          "content": "Ты любишь фотографию. Ты живёшь в Казани. Тебя зовут Саша. Это то, что ты рассказал; если что-то изменилось, поправь меня.\n\nА у нас вот что: Лев прислал первую дорожку для выставки. В середине запись испортил ветер. Мы решили не делать вид, что так и задумано: завтра он попробует записать этот фрагмент заново.",
+          "created": "2026-12-10T17:16:06.188554+00:00",
+          "status": "done",
+          "feedback": "shorter",
+          "meta": {
+            "provider": "memory",
+            "model": "Проверенные факты из памяти",
+            "repairs": 0,
+            "finish_reason": "stop",
+            "usage": {},
+            "in_reply_to": 58,
+            "sources": [],
+            "trace": {
+              "memory_ids": [
+                18,
+                17,
+                16
+              ],
+              "retrieved_memory_ids": [
+                18,
+                17,
+                16
+              ],
+              "story_ids": [
+                "exhibition-1",
+                "exhibition-0"
+              ],
+              "graph_facts": [
+                "Лев — звукорежиссёр и давний друг Миры. Готовит звуковое сопровождение её выставки.",
+                "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+              ],
+              "method": "FTS5 + явные RDF-связи + последние события",
+              "style": {
+                "detail": 0.5,
+                "initiative": 0.45,
+                "warmth": 0.65
+              },
+              "mood": {
+                "valence": 0.04,
+                "energy": 0.563,
+                "label": "Задумчивая",
+                "description": "Что-то задело. Меньше шуток, больше внимания."
+              }
+            },
+            "topics": [
+              "фотография"
+            ],
+            "fiction": true
+          },
+          "elapsed_seconds": 0.02
+        },
+        {
+          "id": 60,
+          "role": "user",
+          "content": "Расскажи немного об Элине.",
+          "created": "2026-12-10T17:16:50.088006+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "news_ids": [],
+            "news_snapshot": [],
+            "generation_started": "2026-12-10T17:16:50.104762+00:00"
+          }
+        },
+        {
+          "id": 61,
+          "role": "assistant",
+          "content": "Элина — моя подруга и соседка по мастерской. Она керамист. Мы делим рабочее место и по четвергам обычно пьём чай.",
+          "created": "2026-12-10T17:17:23.717591+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "provider": "llama",
+            "model": "SILLY-Gemma-4-E2B",
+            "usage": {
+              "completion_tokens": 416,
+              "prompt_tokens": 1636,
+              "total_tokens": 2052,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "input_tokens_preflight": 1636,
+            "repairs": 0,
+            "finish_reason": "stop",
+            "in_reply_to": 60,
+            "sources": [],
+            "trace": {
+              "memory_ids": [
+                18
+              ],
+              "retrieved_memory_ids": [
+                18,
+                17,
+                16
+              ],
+              "story_ids": [
+                "exhibition-1",
+                "exhibition-0"
+              ],
+              "graph_facts": [
+                "Элина — керамист и подруга Миры. Они делят мастерскую и пьют чай по четвергам.",
+                "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+              ],
+              "method": "FTS5 + явные RDF-связи + последние события",
+              "style": {
+                "detail": 0.35,
+                "initiative": 0.45,
+                "warmth": 0.65
+              },
+              "mood": {
+                "valence": 0.04,
+                "energy": 0.563,
+                "label": "Задумчивая",
+                "description": "Что-то задело. Меньше шуток, больше внимания."
+              }
+            },
+            "topics": [],
+            "fiction": true
+          },
+          "elapsed_seconds": 33.61
+        },
+        {
+          "id": 62,
+          "role": "user",
+          "content": "Давай обсудим эту новость. Что ты об этом думаешь?",
+          "created": "2026-12-10T17:21:08.266857+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "news_ids": [
+              "504027ca31590347"
+            ],
+            "news_snapshot": [
+              {
+                "id": "504027ca31590347",
+                "title": "Winter exercise opportunities abound",
+                "summary": "Helsinki offers something for everyone when it comes to physical activity in the colder months, with terrific facilities for sledgers, swimmers, skiers and cyclists alike. Find great tips for keeping active through the winter season!",
+                "url": "https://www.hel.fi/en/news/winter-exercise-opportunities-abound",
+                "source": "Город Хельсинки · официальный сайт",
+                "published": "2026-12-10T09:36:45+00:00",
+                "sample": false
+              }
+            ],
+            "generation_started": "2026-12-10T17:21:08.281639+00:00"
+          }
+        },
+        {
+          "id": 63,
+          "role": "assistant",
+          "content": "Это интересно. Звучит так, будто город старается предложить варианты для активности даже в холодное время. Мне кажется, такие возможности всегда приятны для прогулок по городу.",
+          "created": "2026-12-10T17:22:00.528234+00:00",
+          "status": "done",
+          "feedback": null,
+          "meta": {
+            "provider": "llama",
+            "model": "SILLY-Gemma-4-E2B",
+            "usage": {
+              "completion_tokens": 633,
+              "prompt_tokens": 2010,
+              "total_tokens": 2643,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "input_tokens_preflight": 2010,
+            "repairs": 0,
+            "finish_reason": "stop",
+            "in_reply_to": 62,
+            "sources": [
+              {
+                "id": "504027ca31590347",
+                "title": "Winter exercise opportunities abound",
+                "summary": "Helsinki offers something for everyone when it comes to physical activity in the colder months, with terrific facilities for sledgers, swimmers, skiers and cyclists alike. Find great tips for keeping active through the winter season!",
+                "url": "https://www.hel.fi/en/news/winter-exercise-opportunities-abound",
+                "source": "Город Хельсинки · официальный сайт",
+                "published": "2026-12-10T09:36:45+00:00",
+                "sample": false
+              }
+            ],
+            "trace": {
+              "memory_ids": [
+                17,
+                16
+              ],
+              "retrieved_memory_ids": [
+                18,
+                17,
+                16
+              ],
+              "story_ids": [
+                "exhibition-1",
+                "exhibition-0"
+              ],
+              "graph_facts": [
+                "Мира реставрирует книги, живёт в Каллио в Хельсинки. Любит фотографию и прогулки."
+              ],
+              "method": "FTS5 + явные RDF-связи + последние события",
+              "style": {
+                "detail": 0.35,
+                "initiative": 0.45,
+                "warmth": 0.65
+              },
+              "mood": {
+                "valence": 0.04,
+                "energy": 0.563,
+                "label": "Задумчивая",
+                "description": "Что-то задело. Меньше шуток, больше внимания."
+              }
+            },
+            "topics": [
+              "город"
+            ],
+            "fiction": false
+          },
+          "elapsed_seconds": 52.25
+        }
+      ]
+    }
+  ],
+  "memories_after_reset": [
+    {
+      "id": 18,
+      "key": "интерес",
+      "value": "фотографию",
+      "source_id": 55,
+      "quote": "Я люблю фотографию",
+      "updated": "2026-12-10T17:14:04.791590+00:00"
+    },
+    {
+      "id": 17,
+      "key": "город",
+      "value": "Казани",
+      "source_id": 55,
+      "quote": "Я живу в Казани",
+      "updated": "2026-12-10T17:14:04.786583+00:00"
+    },
+    {
+      "id": 16,
+      "key": "имя",
+      "value": "Саша",
+      "source_id": 55,
+      "quote": "Меня зовут Саша",
+      "updated": "2026-12-10T17:14:04.782136+00:00"
+    }
+  ],
+  "events": [
+    {
+      "id": 70,
+      "kind": "story",
+      "title": "Затея с выставкой",
+      "payload": {
+        "id": "exhibition-0",
+        "title": "Затея с выставкой",
+        "text": "Мы с Львом придумали маленькую выставку: мои фотографии города и его записи уличных звуков. Пока только выбрали шесть снимков. Элина предложила помочь с оформлением.",
+        "topic": "фотография",
+        "people": [
+          "lev",
+          "elina"
+        ],
+        "valence": 0.08,
+        "energy": 0.03,
+        "day": 0,
+        "fiction": true,
+        "demo_step": false
+      },
+      "created": "2026-12-10T17:13:31.340516+00:00"
+    },
+    {
+      "id": 71,
+      "kind": "mood",
+      "title": "Затея с выставкой",
+      "payload": {
+        "before": {
+          "valence": 0.25,
+          "energy": 0.65
+        },
+        "after": {
+          "valence": 0.33,
+          "energy": 0.68
+        },
+        "source": "exhibition-0"
+      },
+      "created": "2026-12-10T17:13:31.340588+00:00"
+    },
+    {
+      "id": 72,
+      "kind": "mood",
+      "title": "В разговоре прозвучала усталость или грусть — Мира стала тише",
+      "payload": {
+        "before": {
+          "valence": 0.33,
+          "energy": 0.68
+        },
+        "after": {
+          "valence": 0.21,
+          "energy": 0.64
+        },
+        "source": 55
+      },
+      "created": "2026-12-10T17:14:04.796002+00:00"
+    },
+    {
+      "id": 73,
+      "kind": "adaptation",
+      "title": "Интерес к теме «фотография» замечен",
+      "payload": {
+        "parameter": "фотография",
+        "before": 0.5,
+        "after": 0.55,
+        "source": 55
+      },
+      "created": "2026-12-10T17:14:04.796038+00:00"
+    },
+    {
+      "id": 74,
+      "kind": "memory",
+      "title": "Сохранён факт: имя",
+      "payload": {
+        "id": 16,
+        "before": null,
+        "after": "Саша",
+        "source_id": 55,
+        "quote": "Меня зовут Саша"
+      },
+      "created": "2026-12-10T17:14:04.796052+00:00"
+    },
+    {
+      "id": 75,
+      "kind": "memory",
+      "title": "Сохранён факт: город",
+      "payload": {
+        "id": 17,
+        "before": null,
+        "after": "Казани",
+        "source_id": 55,
+        "quote": "Я живу в Казани"
+      },
+      "created": "2026-12-10T17:14:04.796062+00:00"
+    },
+    {
+      "id": 76,
+      "kind": "memory",
+      "title": "Сохранён факт: интерес",
+      "payload": {
+        "id": 18,
+        "before": null,
+        "after": "фотографию",
+        "source_id": 55,
+        "quote": "Я люблю фотографию"
+      },
+      "created": "2026-12-10T17:14:04.796070+00:00"
+    },
+    {
+      "id": 77,
+      "kind": "mood",
+      "title": "Новый день: настроение немного возвращается к обычному",
+      "payload": {
+        "before": {
+          "valence": 0.21,
+          "energy": 0.64
+        },
+        "after": {
+          "valence": 0.22,
+          "energy": 0.643
+        },
+        "source": null
+      },
+      "created": "2026-12-10T17:16:05.445241+00:00"
+    },
+    {
+      "id": 78,
+      "kind": "story",
+      "title": "Не тот звук",
+      "payload": {
+        "id": "exhibition-1",
+        "title": "Не тот звук",
+        "text": "Лев прислал первую дорожку для выставки. В середине запись испортил ветер. Мы решили не делать вид, что так и задумано: завтра он попробует записать этот фрагмент заново.",
+        "topic": "музыка",
+        "people": [
+          "lev"
+        ],
+        "valence": -0.18,
+        "energy": -0.08,
+        "day": 1,
+        "fiction": true,
+        "demo_step": true
+      },
+      "created": "2026-12-10T17:16:05.445343+00:00"
+    },
+    {
+      "id": 79,
+      "kind": "mood",
+      "title": "Не тот звук",
+      "payload": {
+        "before": {
+          "valence": 0.22,
+          "energy": 0.643
+        },
+        "after": {
+          "valence": 0.04,
+          "energy": 0.563
+        },
+        "source": "exhibition-1"
+      },
+      "created": "2026-12-10T17:16:05.445373+00:00"
+    },
+    {
+      "id": 80,
+      "kind": "adaptation",
+      "title": "Обратная связь: короче",
+      "payload": {
+        "parameter": "detail",
+        "before": 0.5,
+        "after": 0.35,
+        "source": 59
+      },
+      "created": "2026-12-10T17:16:49.392035+00:00"
+    },
+    {
+      "id": 81,
+      "kind": "adaptation",
+      "title": "Параметры общения сброшены",
+      "payload": {
+        "before": {
+          "style": {
+            "detail": 0.35,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "topics": {
+            "книги": 0.5,
+            "фотография": 0.55,
+            "музыка": 0.5,
+            "город": 0.5
+          }
+        },
+        "after": {
+          "style": {
+            "detail": 0.5,
+            "initiative": 0.45,
+            "warmth": 0.65
+          },
+          "topics": {
+            "книги": 0.5,
+            "фотография": 0.5,
+            "музыка": 0.5,
+            "город": 0.5
+          }
+        }
+      },
+      "created": "2026-12-10T17:22:24.511105+00:00"
+    }
+  ]
+}

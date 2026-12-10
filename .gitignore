@@ -12,7 +12,10 @@ node_modules/
 *.log
 *.sqlite*
 dist/
+build/
 *.egg-info/
 .coverage
 playwright-report/
 test-results/
+docs/ai/01-dialogue.md
+scripts/export_ai_history.py
